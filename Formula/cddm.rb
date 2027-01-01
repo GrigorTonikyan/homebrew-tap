@@ -1,13 +1,13 @@
 class Cddm < Formula
   desc "Polyglot Code De-Duplication Meister & Autonomous Refactoring Engine"
   homepage "https://git.gt-web-dev.com/gt-dev/cddm"
-  version "4.16.12"
+  version "4.16.13"
   license "MIT OR Apache-2.0"
 
   on_linux do
     on_intel do
       url "https://git.gt-web-dev.com/gt-dev/cddm/releases/download/v#{version}/cddm-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88e9f4186a8efc133865bd0a8c156eee822a5634b1465824fe42af212e54e54e"
+      sha256 "755a40fbd983a8b15b2ed3409db135ad1494faeca3ebaec3abb24dd0f6aa2124"
     end
   end
 
